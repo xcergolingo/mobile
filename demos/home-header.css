@@ -1,0 +1,98 @@
+.home-header-container {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: #7ed0f1;
+  box-shadow: 0 1px 12px #10244b12;
+}
+.home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1180px;
+  min-height: 60px;
+  margin: auto;
+  padding: 10px 18px;
+  gap: 12px;
+  overflow: visible;
+}
+.gl-header-brand-stack {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  gap: 5px;
+}
+.gl-app-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0;
+  font-family: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", system-ui, sans-serif;
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: -2px;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.gl-logo-go { color: white; }
+.gl-logo-lin { color: #ff3038; }
+.gl-logo-end { color: #0089ed; }
+.gl-color-subtitle {
+  width: 100%;
+  color: #075ab6;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: clamp(11px, 2.8vw, 15px);
+  font-weight: 800;
+  line-height: 1.25;
+  background: linear-gradient(105deg,#b60000 5%,#c17b00 25%,#71a800 43%,#009d27 55%,#008da6 68%,#172bb5 82%,#9200a9 98%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.gl-header-menu {
+  position: relative;
+  flex: none;
+  margin-left: auto;
+}
+.gl-header-menu summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  color: #10244b;
+  cursor: pointer;
+  list-style: none;
+}
+.gl-header-menu summary::-webkit-details-marker { display: none; }
+.gl-header-menu summary svg { width: 36px; height: 36px; }
+.gl-header-menu nav {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 2000;
+  display: grid;
+  min-width: 180px;
+  padding: 8px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px #10244b30;
+}
+.gl-header-menu nav a {
+  display: block;
+  padding: 12px;
+  color: #10244b;
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 2;
+  text-decoration: none;
+}
+.gl-header-menu:not([open]) nav { display: none; }
+@media (max-width: 700px) {
+  .home-header { padding: 8px 14px; }
+  .gl-app-wordmark { font-size: 32px; }
+}
