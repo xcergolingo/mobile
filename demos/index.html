@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f8fe">
+  <meta name="description" content="Watch GoLingo walkthroughs and find a demo for the feature you want to try.">
+  <title>Demos | GoLingo</title>
+  <link rel="canonical" href="https://www.golingoapp.com/demos/">
+  <link rel="icon" type="image/png" href="brand-mark.png">
+  <link rel="stylesheet" href="library.css">
+  <script src="library.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap navbar">
+      <a class="wordmark" href="/" aria-label="GoLingo home">
+        <img src="brand-mark.png" alt="" width="38" height="38">GoLingo
+      </a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/demos/" aria-current="page">Demos</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="library">
+    <div class="wrap">
+      <div class="library-heading">
+        <h1>GoLingo demos</h1>
+        <p>Find a walkthrough for the feature you want to try.</p>
+      </div>
+      <div class="library-tools" hidden>
+        <div class="filters" role="group" aria-label="Filter demos by topic">
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">All demos</button>
+          <button type="button" class="chip" data-filter="overview" aria-pressed="false">Getting started</button>
+          <button type="button" class="chip" data-filter="create" aria-pressed="false">Create lessons</button>
+          <button type="button" class="chip" data-filter="games" aria-pressed="false">Games and activities</button>
+          <button type="button" class="chip" data-filter="locations" aria-pressed="false">Location practice</button>
+        </div>
+        <div class="search-and-count">
+          <div class="search-field">
+            <label for="demo-search">Search demos</label>
+            <input id="demo-search" type="search" placeholder="Title or topic" autocomplete="off">
+          </div>
+          <p id="demo-count" role="status" aria-atomic="true">4 demos</p>
+        </div>
+      </div>
+      <div class="empty-state" hidden>
+        <p>No demos match your filters.</p>
+        <button type="button" class="chip clear-filters" hidden>Clear filters</button>
+      </div>
+      <div class="demo-grid" aria-label="Demo videos">
+        <article class="demo-card" data-topic="overview" id="golingo-in-30-seconds">
+      <a class="demo-link" href="media/golingo-in-30-seconds.mp4" data-demo data-captions="media/golingo-in-30-seconds.vtt">
+        <div class="demo-shot"><img src="media/golingo-in-30-seconds.webp" alt="" loading="lazy"><span class="play-mark" aria-hidden="true"></span></div>
+        <div class="demo-body">
+          <div class="demo-meta"><span>Getting started</span><time datetime="PT30S">0:30</time></div>
+          <h2>GoLingo in 30 seconds</h2>
+          <p>Write a Spanish sentence, play Pogo Penguin with its words, and hear it when you arrive at a café.</p>
+        </div>
+      </a>
+    </article>
+        <article class="demo-card" data-topic="create" id="write-your-sentence">
+      <a class="demo-link" href="media/write-your-sentence.mp4" data-demo data-captions="media/write-your-sentence.vtt">
+        <div class="demo-shot"><img src="media/write-your-sentence.webp" alt="" loading="lazy"><span class="play-mark" aria-hidden="true"></span></div>
+        <div class="demo-body">
+          <div class="demo-meta"><span>Create lessons</span><time datetime="PT7S">0:07</time></div>
+          <h2>Write your own sentence</h2>
+          <p>Open Go, choose Type, and save the sentence you want to practice with its translation.</p>
+        </div>
+      </a>
+    </article>
+        <article class="demo-card" data-topic="games" id="practice-with-pogo-penguin">
+      <a class="demo-link" href="media/practice-with-pogo-penguin.mp4" data-demo data-captions="media/practice-with-pogo-penguin.vtt">
+        <div class="demo-shot"><img src="media/practice-with-pogo-penguin.webp" alt="" loading="lazy"><span class="play-mark" aria-hidden="true"></span></div>
+        <div class="demo-body">
+          <div class="demo-meta"><span>Games and activities</span><time datetime="PT12S">0:12</time></div>
+          <h2>Practice with Pogo Penguin</h2>
+          <p>Open Online Site Games from a saved sentence and practice a new word on each landing.</p>
+        </div>
+      </a>
+    </article>
+        <article class="demo-card" data-topic="locations" id="practice-at-a-real-place">
+      <a class="demo-link" href="media/practice-at-a-real-place.mp4" data-demo data-captions="media/practice-at-a-real-place.vtt">
+        <div class="demo-shot"><img src="media/practice-at-a-real-place.webp" alt="" loading="lazy"><span class="play-mark" aria-hidden="true"></span></div>
+        <div class="demo-body">
+          <div class="demo-meta"><span>Location practice</span><time datetime="PT17S">0:17</time></div>
+          <h2>Hear a sentence at a pinned place</h2>
+          <p>Save a café pin, turn on location learning, and listen to your sentence when you arrive.</p>
+        </div>
+      </a>
+    </article>
+      </div>
+    </div>
+  </main>
+  <dialog class="media-dialog" id="demo-dialog" aria-labelledby="demo-title" aria-describedby="demo-description">
+    <div class="dialog-top">
+      <div><h2 id="demo-title"></h2><p id="demo-description"></p></div>
+      <button type="button" class="dialog-close" autofocus>Close</button>
+    </div>
+    <div class="dialog-player"><video controls playsinline preload="metadata"></video></div>
+    <p class="player-error" hidden>Playback failed. <a>Open the video directly</a>.</p>
+  </dialog>
+</body>
+</html>
